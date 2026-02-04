@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Evaluación Web 1</title>
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+
+  <header class="bg-indigo-600 text-white p-4 text-center">
+    <h1 class="text-2xl font-bold">Centro de Servicios</h1>
+    <p class="text-sm">Sistema de reserva de turnos</p>
+  </header>
+
+  <main class="max-w-6xl mx-auto p-4 grid grid-cols-1 md:grid-cols-3 gap-6">
+
+    <!-- SERVICIOS -->
+    <section class="md:col-span-2">
+      <h2 class="text-xl font-semibold mb-4">Servicios disponibles</h2>
+      <div id="servicios" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+    </section>
+
+    <!-- RESERVAS -->
+    <aside class="bg-white p-4 rounded shadow">
+      <h2 class="text-xl font-semibold mb-4">Turnos reservados</h2>
+      <div id="reservas"></div>
+      <p id="total" class="font-bold mt-4">Total turnos: 0</p>
+    </aside>
+
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
